@@ -12,22 +12,15 @@ Journal: Applied Stochastic Models in Business and Industry
 
 The study investigates systemic risk and the evolution of network structures in cryptocurrency markets using Value-at-Risk (VaR), Conditional Value-at-Risk (CoVaR), and network analysis techniques.
 
-## Data
+## Data and replication code
 
-The financial data used in this study were retrieved from Yahoo Finance:
+The financial data used in this study were retrieved from Yahoo Finance: https://finance.yahoo.com/
 
-https://finance.yahoo.com/
+The original dataset is provided in gzip-compressed CSV format (`crypto_data_2016-2026.csv.gz`) to comply with GitHub's file upload size limit. Compression is lossless and preserves all original observations.
 
-## Repository contents
+The R script (`Main_GitHub.R`) reads the compressed dataset directly, without requiring manual decompression.
 
-- Code: R scripts used for data processing, statistical analysis, and network construction.
-- Data: Data documentation and instructions for retrieving the original data.
-- Results: Main empirical results.
-- Figures: Figures associated with the empirical analysis.
-
-## Reproducibility
-
-The R scripts and data retrieval instructions are provided to facilitate the replication of the empirical results presented in the paper.
+To reproduce the analysis, download both files, place them in the same working directory, and run the R script.
 
 ## Citation
 
